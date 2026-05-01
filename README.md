@@ -100,9 +100,3 @@ Make sure `Heart_disease_cleveland_new.csv` is in the same directory as the note
 - Decision Tree shows mild overfitting (gap between test and CV accuracy)
 
 ---
-
-## Next Steps (Week 4)
-
-- Error analysis for Logistic Regression — identify and analyse misclassified patients
-- Hyperparameter tuning
-- Exploration of ensemble methods (Random Forest, Gradient Boosting)
